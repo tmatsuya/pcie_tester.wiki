@@ -1,3 +1,6 @@
+ Wiki_ ▸ [[How To Build]] ▸ **IO Mapped Memory Address Table**
+.. _Wiki: Home
+
 =========== =========== ========== ========= =========================
 Address     Size (Byte) Permission Area
 00-03       4           rw         system    Interface IPv4 addr
