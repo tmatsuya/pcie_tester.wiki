@@ -2,6 +2,16 @@
 .. _Wiki: Home
 
 |BAR0 address|R/W|Name                                    |Description    |
-|----|---|--------------------------------|-----------|
-|+00 |R/W|Link Speed/Width                |    |
-|+03 |   | |      |
+|------|---|-----------------|------------------------------------------------------|
+|+00   |R/W|Link Speed/Width |0X:Gen1 1X:Gen2 X0:×1 X1:×2 X2:X4 X3:×8               |
+|+03   |R/W|TEST mode        |00:stop 01:write 02:read bulk 03:read 04:read&write   |
+|+04-07|R/W|test parameter   ||
+|+08-0B|R/W|CFG,CFG_L        ||
+|+0C-0F|R/W|CFG_D, CFG_D2    ||
+|+12-13|R/W|DMA ADDRH        ||
+|+14-17|R/W|DMA ADDRL        ||
+|+1A-1B|R/W|DMA LENGTH       ||
+|+20-23|R  |TX PPS           ||
+|+24-27|R  |TX BYTES         ||
+|+28-2B|R  |RX PPS           ||
+|+2C-2F|R  |RX BYTES         ||
