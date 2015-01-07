@@ -5,7 +5,7 @@
 |------|---|-----------------|------------------------------------------------------|
 |+00   |R/W|Link Speed/Width |0X:Gen1 1X:Gen2 X0:×1 X1:×2 X2:X4 X3:×8               |
 |+03   |R/W|TEST mode        |00:stop 01:write 02:read bulk 03:read 04:read&write   |
-|+04-07|R/W|test parameter   ||
+|+04-07|R/W|test parameter   |b31-16:TLP remain b15-8:TLP tx count b7-0:TLP length (DW)|
 |+08-0B|R/W|CFG,CFG_L        ||
 |+0C-0F|R/W|CFG_D, CFG_D2    ||
 |+12-13|R/W|DMA ADDRH        |(b47-b32)|
