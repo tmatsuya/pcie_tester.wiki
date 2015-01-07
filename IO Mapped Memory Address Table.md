@@ -7,7 +7,7 @@
 |+03   |R/W|TEST mode        |00:stop 01:write 02:read bulk 03:read 04:read&write   |
 |+04-05|R/W|TLP buffer max   |Default:16H|
 |+06   |R/W|read TLP TX cycle|Default:0AH|
-|+07   |R/W|TLP length (DW)  |Default:10H (64 yte)|
+|+07   |R/W|TLP length (DW)  |Default:10H (64 byte)|
 |+08-0B|R/W|CFG,CFG_L        ||
 |+0C-0F|R/W|CFG_D, CFG_D2    ||
 |+12-13|R/W|DMA ADDRH        |(b47-b32)|
