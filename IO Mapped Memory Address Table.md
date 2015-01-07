@@ -15,3 +15,7 @@
 |+24-27|R  |TX BYTES         ||
 |+28-2B|R  |RX PPS           ||
 |+2C-2F|R  |RX BYTES         ||
+|+30-33|R  |DEBUG1           ||
+|+34-37|R  |DEBUG2           ||
+|+38-3B|R  |DEBUG3           ||
+|+3C-3F|R  |DEBUG4           ||
