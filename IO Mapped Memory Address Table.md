@@ -9,8 +9,8 @@
 |+06   |R/W|read TLP TX cycle|Default:0AH|
 |+07   |R/W|TLP length (DW)  |Default:10H (64 byte)|
 |+08-0B|R  |CFG,CFG_L        ||
-|+0C-0D|R  |Max Pay Load     ||
-|+0E-0F|R  |Max Read Request Size||
+|+0C-0D|R  |Max Pay Load     |128-4096|
+|+0E-0F|R  |Max Read Request Size|128-4096|
 |+12-13|R/W|DMA ADDRH        |(b47-b32)|
 |+14-17|R/W|DMA ADDRL        |(b31-b2)|
 |+1A-1B|R/W|DMA LENGTH       ||
