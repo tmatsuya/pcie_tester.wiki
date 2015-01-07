@@ -8,8 +8,8 @@
 |+04-07|R/W|test parameter   ||
 |+08-0B|R/W|CFG,CFG_L        ||
 |+0C-0F|R/W|CFG_D, CFG_D2    ||
-|+12-13|R/W|DMA ADDRH        ||
-|+14-17|R/W|DMA ADDRL        ||
+|+12-13|R/W|DMA ADDRH        |(b47-b32)|
+|+14-17|R/W|DMA ADDRL        |(b31-b2)|
 |+1A-1B|R/W|DMA LENGTH       ||
 |+20-23|R  |TX PPS           ||
 |+24-27|R  |TX BYTES         ||
