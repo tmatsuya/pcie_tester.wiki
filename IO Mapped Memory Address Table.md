@@ -13,7 +13,7 @@
 |+0E-0F|R  |Max Read Request Size|128-4096|
 |+12-13|R/W|DMA BASE ADDRH        |(b47-b32)|
 |+14-17|R/W|DMA BASE ADDRL        |(b31-b2)|
-|+1A-1B|R/W|DMA LENGTH       ||
+|+18-1B|R/W|DMA LENGTH            |(b31-b2)|
 |+20-23|R  |TX PPS           ||
 |+24-27|R  |TX BYTES         ||
 |+28-2B|R  |RX PPS           ||
